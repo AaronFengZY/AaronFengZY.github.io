@@ -98,6 +98,12 @@
     }
     .interests li::marker { color: var(--accent); }
     .research-note { margin-top: 1mm; }
+    .research-project {
+      margin-top: 1mm;
+      padding-left: 3mm;
+      border-left: 2px solid var(--rule);
+    }
+    .sheet:first-child section { margin-top: 3mm; }
     .continuation {
       display: flex;
       justify-content: space-between;
@@ -225,7 +231,11 @@
           </div>
           <p class="details small">Spatial Intelligence Group &middot; Group lead: Baining Guo</p>
           <p class="small">Advisors: Jianfeng Xiang, Zhenhua Liu, Sicheng Xu, and Jiaolong Yang</p>
-          <p class="research-note small">Research on embodied AI.</p>
+          <div class="research-project" role="group" aria-label="CogACT2 project">
+            <p class="small"><strong><a href="https://microsoft.github.io/CogACT2/">CogACT2</a> &middot; Contributor</strong> &middot; <a href="https://arxiv.org/abs/2611.37948">Paper</a> / <a href="https://github.com/microsoft/cogact2">Code</a> / <a href="https://huggingface.co/collections/microsoft/cogact2">Models</a></p>
+            <p class="small">A simple 2.4B vision-language-action model for generalizable robotic manipulation.</p>
+            <p class="small"><strong>My contribution:</strong> Training-data construction and RoboDojo evaluation.</p>
+          </div>
         </div>
         <div class="entry">
           <div class="entry-head">
@@ -265,7 +275,7 @@
         </ul>
       </section>
 
-      <footer class="footer"><span>Zhiyuan (Aaron) Feng &middot; Academic CV</span><span>Updated October 2026 &middot; 1 / 3</span></footer>
+      <footer class="footer"><span>Zhiyuan (Aaron) Feng &middot; Academic CV</span><span>Updated December 2026 &middot; 1 / 3</span></footer>
     </article>
 
     <article class="sheet" aria-label="Curriculum vitae, page 2">
@@ -329,7 +339,7 @@
           <p class="venue"><strong>ICLR 2026</strong></p>
         </div>
       </section>
-      <footer class="footer"><span>Zhiyuan (Aaron) Feng &middot; Academic CV</span><span>Updated October 2026 &middot; 2 / 3</span></footer>
+      <footer class="footer"><span>Zhiyuan (Aaron) Feng &middot; Academic CV</span><span>Updated December 2026 &middot; 2 / 3</span></footer>
     </article>
 
     <article class="sheet compact" aria-label="Curriculum vitae, page 3">
@@ -402,7 +412,7 @@
           <span>National Olympiad in Informatics in Provinces (NOIP), First Prize</span><span>2017, 2018</span>
         </div>
       </section>
-      <footer class="footer"><span>Zhiyuan (Aaron) Feng &middot; Academic CV</span><span>Updated October 2026 &middot; 3 / 3</span></footer>
+      <footer class="footer"><span>Zhiyuan (Aaron) Feng &middot; Academic CV</span><span>Updated December 2026 &middot; 3 / 3</span></footer>
     </article>
   </main>
 </body>

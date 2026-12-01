@@ -126,6 +126,12 @@
           <heading id="news-heading" role="heading" aria-level="2">News</heading>
           <ul class="news-feed">
             <li>
+              <time class="news-date" datetime="2026-11-27">[2026-11-27]</time>
+              <div class="news-message">
+                <span class="news-icon" aria-hidden="true">🤖</span>Our work <a href="https://arxiv.org/abs/2611.37948" target="_blank" rel="noopener">CogACT2</a>, a simple 2.4B vision-language-action model for strong and generalizable robotic manipulation, is now available on arXiv. <a href="https://microsoft.github.io/CogACT2/" target="_blank" rel="noopener">Webpage</a>.
+              </div>
+            </li>
+            <li>
               <time class="news-date" datetime="2026-10">[2026-10]</time>
               <div class="news-message">
                 <span class="news-icon" aria-hidden="true">🚀</span><a href="https://arxiv.org/pdf/2610.26770" target="_blank" rel="noopener">HarnessPro</a> and <a href="https://arxiv.org/abs/2610.14977" target="_blank" rel="noopener">EnactOpt</a>, developed during my research internship at <strong>Kling AI</strong>, are now available on arXiv.
@@ -222,7 +228,32 @@
             <span id="publication-count" class="publication-count" role="status" aria-live="polite" aria-atomic="true"></span>
           </div>
         <table class="papers" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-          <tr class="first-author-paper" data-categories="harnesses">
+          <tr data-categories="models" data-published="2026-11-27">
+            <td style="padding:20px;width:30%;vertical-align:middle">
+              <img src="images/publish/CogACT2-preview.png" width="220" height="271" alt="CogACT2 benchmark overview, VLA architecture, camera-space calibration pipeline, and ImageAct training-data construction">
+            </td>
+            <td style="padding:20px;width:70%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2611.37948" target="_blank" rel="noopener">
+                <papertitle>CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation</papertitle>
+              </a>
+              <br>
+              <a:focus><strong>Zhiyuan Feng</strong> &middot; Co-author</a:focus>
+              <br>
+              <a href="https://arxiv.org/pdf/2611.37948" target="_blank" rel="noopener">Paper</a> /
+              <a href="https://microsoft.github.io/CogACT2/" target="_blank" rel="noopener">Webpage</a> /
+              <a href="https://github.com/microsoft/CogACT2" target="_blank" rel="noopener">Code (GitHub)</a> /
+              <a href="https://huggingface.co/collections/microsoft/cogact2" target="_blank" rel="noopener">Models</a> /
+              <a href="https://github.com/microsoft/CogACT2/blob/main/benchmarks/README.md" target="_blank" rel="noopener">Evaluation</a> /
+              <a href="https://huggingface.co/microsoft/CogACT2-RoboDojo" target="_blank" rel="noopener">RoboDojo Model</a>
+              <br>
+              <em class="venue venue-arxiv"><strong>arXiv 2026</strong></em>
+              <p></p>
+              <p>We present <strong>CogACT2</strong>, a simple <strong>2.4B-parameter VLA model</strong> that pairs a vision-language model with an action transformer. We align heterogeneous robot demonstrations in camera space and introduce <strong>ImageAct</strong> to turn still images into instruction-conditioned motion targets. Scalable supervision and effective pretraining yield strong generalization across simulation benchmarks and three real robots, including bimanual manipulation and dexterous hand control.</p>
+              <p><strong>My contribution:</strong> I contributed to training-data construction and RoboDojo evaluation.</p>
+            </td>
+          </tr>
+
+          <tr class="first-author-paper" data-categories="harnesses" data-published="2026-10-19">
             <td style="padding:20px;width:30%;vertical-align:middle">
               <img src="images/publish/HarnessPro-preview.png" width="220" alt="HarnessPro trajectory diagnosis, harness editing, and performance-cost selection, with benchmark performance and efficiency results">
             </td>
@@ -244,7 +275,7 @@
             </td>
           </tr>
 
-          <tr class="first-author-paper" data-categories="harnesses">
+          <tr class="first-author-paper" data-categories="harnesses" data-published="2026-10-10">
             <td style="padding:20px;width:30%;vertical-align:middle">
               <img src="images/publish/EnactOpt-preview.png" width="220" alt="EnactOpt rollout diagnosis and harness evolution, with task success rates on VLABench, ALFWorld, and EAI">
             </td>
@@ -265,7 +296,7 @@
             </td>
           </tr>
 
-          <tr class="first-author-paper" data-categories="harnesses benchmarks">
+          <tr class="first-author-paper" data-categories="harnesses benchmarks" data-published="2026-05-18">
             <td style="padding:20px;width:30%;vertical-align:middle">
               <img src='images/publish/TaskGround.png' width="220">
             </td>
@@ -285,7 +316,148 @@
             </td>
           </tr>
 
-          <tr class="first-author-paper" data-categories="benchmarks">
+          <tr class="first-author-paper" data-categories="models" data-published="2026-05-18">
+            <td style="padding:20px;width:30%;vertical-align:middle">
+              <img src='images/publish/fromvideo.png' width="220">
+            </td>
+            <td style="padding:20px;width:70%;vertical-align:middle">
+              <a href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.177126525.54038135" target="_blank">
+                <papertitle>From Human Videos to Robot Manipulation: A Survey on Scalable Vision-Language-Action Learning with Human-Centric Data</papertitle>
+              </a>
+              <br>
+              <a:focus><strong>Zhiyuan Feng</strong>, Qixiu Li, Huizhi Liang, Rushuai Yang, Yichao Shen, Zhiying Du, Zhaowei Zhang, <span class="corresponding"><a href="https://yudeng.github.io/" target="_blank">Yu Deng</a><sup>✉</sup></span>, Li Zhao, Hao Zhao, Zongqing Lu, Oier Mees, Marc Pollefeys, <span class="corresponding"><a href="https://jlyang.org/" target="_blank">Jiaolong Yang</a><sup>✉</sup></span>, <a href="https://www.microsoft.com/en-us/research/people/bainguo/" target="_blank">Baining Guo</a></a:focus>
+              <br>
+              <a href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.177126525.54038135" target="_blank">Paper</a> /
+              <a href="https://aaronfengzy.github.io/HumanCentricToVLA-Survey/" target="_blank">Webpage</a>
+              <br>
+              <em class="venue venue-workshop"><strong>IJCAI 2026 Survey Track</strong></em> 🔥🔥🔥
+              <p></p>
+              <p>We survey how to turn abundant human videos into actionable supervision for VLA models, organizing methods into four categories and outlining key challenges for reliable real-world transfer.</p>
+            </td>
+          </tr>
+
+          <tr data-categories="benchmarks" data-published="2026-05-11">
+            <td style="padding:20px;width:30%;vertical-align:middle">
+              <img src='images/publish/WorldReasonBench.png' width="220">
+            </td>
+            <td style="padding:20px;width:70%;vertical-align:middle">
+              <a href="https://arxiv.org/pdf/2605.10434" target="_blank">
+                <papertitle>WorldReasonBench: Human-Aligned Stress Testing of Video Generators as Future World-State Predictors</papertitle>
+              </a>
+              <br>
+              <a:focus>Keming Wu, Yijing Cui, Wenhan Xue, Qijie Wang, Xuan Luo, <strong>Zhiyuan Feng</strong>, Zuhao Yang, Sudong Wang, Sicong Jiang, Haowei Zhu, Zihan Wang, Ping Nie, Wenhu Chen, Bin Wang</a:focus>
+              <br>
+              <a href="https://arxiv.org/pdf/2605.10434" target="_blank">Paper</a> /
+              <a href="https://huggingface.co/datasets/WorldReasonBench/WorldRewardBench" target="_blank">Dataset</a>
+              <br>
+              <em class="venue venue-top"><strong>NeurIPS 2026</strong></em> 🔥🔥🔥
+              <p></p>
+              <p>We introduce WorldReasonBench, a human-aligned benchmark that stress-tests video generators as future world-state predictors across four dimensions—World Knowledge, Human Centric, Logic Reasoning, and Information-Based reasoning—covering diverse tasks from physical dynamics and cultural understanding to spatial geometry and quantitative math.</p>
+            </td>
+          </tr>
+
+          <tr data-categories="models" data-published="2026-03-26">
+            <td style="padding:20px;width:30%;vertical-align:middle">
+              <img src='images/publish/HiSpatial.png' width="220">
+            </td>
+            <td style="padding:20px;width:70%;vertical-align:middle">
+              <a href="https://arxiv.org/pdf/2603.25411" target="_blank">
+                <papertitle>HiSpatial: Taming Hierarchical 3D Spatial Understanding in Vision-Language Models</papertitle>
+              </a>
+              <br>
+              <a:focus>Huizhi Liang, Yichao Shen, <a href="https://yudeng.github.io/" target="_blank">Yu Deng</a>, Sicheng Xu, <strong>Zhiyuan Feng</strong>, Tong Zhang, Yaobo Liang, <a href="https://jlyang.org/" target="_blank">Jiaolong Yang</a></a:focus>
+              <br>
+              <a href="https://arxiv.org/pdf/2603.25411" target="_blank">Paper</a> /
+              <a href="https://microsoft.github.io/HiSpatial/" target="_blank">Webpage</a> /
+              <a href="https://github.com/microsoft/HiSpatial" target="_blank">Code</a>
+              <br>
+              <em class="venue venue-top"><strong>CVPR 2026</strong></em> 🔥🔥🔥
+              <p></p>
+              <p>We propose a hierarchical framework that decomposes 3D spatial understanding in VLMs into four progressive levels, and build an automated pipeline over ~5M images to generate 3D spatial VQA data for fine-tuning, achieving state-of-the-art on multiple spatial reasoning benchmarks.</p>
+            </td>
+          </tr>
+
+          <tr data-categories="harnesses" data-published="2026-02-07">
+            <td style="padding:20px;width:30%;vertical-align:middle">
+              <img src='images/publish/AD-MIR.png' width="220">
+            </td>
+            <td style="padding:20px;width:70%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2602.07625" target="_blank">
+                <papertitle>AD-MIR: Bridging the Gap from Perception to Persuasion in Advertising Video Understanding via Structured Reasoning</papertitle>
+              </a>
+              <br>
+              <a:focus>Binxiao Xu, Junyu Feng, Xiaopeng Lin, Haodong Li, <strong>Zhiyuan Feng</strong>, Bohan Zeng, Shaolin Lu, Ming Lu, Qi She, Wentao Zhang</a:focus>
+              <br>
+              <a href="https://arxiv.org/abs/2602.07625" target="_blank">Paper</a>
+              <br>
+              <em class="venue venue-top"><strong>ICML 2026</strong></em> 🔥🔥🔥
+              <p></p>
+              <p>We propose AD-MIR, a two-stage framework that decodes advertising intent by first constructing a structured multimodal database via semantic retrieval and keyword matching, then reasoning over it with an iterative, evidence-grounded inquiry loop that mimics marketing expertise, achieving state-of-the-art on AdsQA.</p>
+            </td>
+          </tr>
+
+          <tr data-categories="models" data-published="2025-12-05">
+            <td style="padding:20px;width:30%;vertical-align:middle">
+              <img src='images/publish/himoevla.png' width="220">
+            </td>
+            <td style="padding:20px;width:70%;vertical-align:middle">
+              <a href="https://arxiv.org/pdf/2512.05693" target="_blank">
+                <papertitle>HiMoE-VLA: Hierarchical Mixture-of-Experts for Generalist Vision-Language-Action Policies</papertitle>
+              </a>
+              <br>
+              <a:focus>Zhiying Du, Bei Liu, Yaobo Liang, Yichao Shen, Haidong Cao, Xiangyu Zheng, <strong>Zhiyuan Feng</strong>, Zuxuan Wu, <a href="https://jlyang.org/" target="_blank">Jiaolong Yang</a>, Yu-Gang Jiang</a:focus>
+              <br>
+              <a href="https://arxiv.org/pdf/2512.05693" target="_blank">Paper</a> /
+              <a href="https://github.com/ZhiyingDu/HiMoE-VLA" target="_blank">Code</a>
+              <br>
+              <em class="venue venue-arxiv"><strong>arXiv 2025</strong></em>
+              <p></p>
+              <p>We propose <strong>HiMoE-VLA</strong>, a vision-language-action framework that tackles cross-embodiment heterogeneity via a Hierarchical Mixture-of-Experts action module, adaptively handling diverse action spaces, sensor configurations, and control frequencies to deliver consistent gains and robust generalization across simulation benchmarks and real-world robotic platforms.</p>
+            </td>
+          </tr>
+
+          <tr data-categories="models" data-published="2025-11-24">
+            <td style="padding:20px;width:30%;vertical-align:middle">
+              <img src='images/publish/discover.png' width="220">
+            </td>
+            <td style="padding:20px;width:70%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2511.19528" target="_blank">
+                <papertitle>Discover, Learn, and Reinforce: Scaling Vision-Language-Action Pretraining with Diverse RL-Generated Trajectories</papertitle>
+              </a>
+              <br>
+              <a:focus>Rushuai Yang, <strong>Zhiyuan Feng</strong>, Tianxiang Zhang, Kaixin Wang, Chuheng Zhang, Li Zhao, Xiu Su, Yi Chen, Jiang Bian</a:focus>
+              <br>
+              <a href="https://arxiv.org/abs/2511.19528" target="_blank">Paper</a>
+              <br>
+              <em class="venue venue-arxiv"><strong>arXiv 2025</strong></em>
+              <p></p>
+              <p>We propose DLR, an information-theoretic multi-pattern RL framework that generates diverse, high-success manipulation trajectories for scalable VLA pretraining, improving transfer and showing better data-scaling than standard single-pattern RL.</p>
+            </td>
+          </tr>
+
+          <tr data-categories="models" data-published="2025-10-24">
+            <td style="padding:20px;width:30%;vertical-align:middle">
+              <img src='images/publish/VITRA.png' width="220">
+            </td>
+            <td style="padding:20px;width:70%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2510.21571" target="_blank">
+                <papertitle>VITRA: Scalable vision-language-action model pretraining for robotic manipulation with real-life human activity videos</papertitle>
+              </a>
+              <br>
+              <a:focus>Qixiu Li, <a href="https://yudeng.github.io/" target="_blank">Yu Deng</a>, Yaobo Liang, Lin Luo, Lei Zhou, Chengtang Yao, Lingqi Zeng, <strong>Zhiyuan Feng</strong>, Huizhi Liang, Sicheng Xu, Yizhong Zhang, Xi Chen, Hao Chen, Lily Sun, Dong Chen, <a href="https://jlyang.org/" target="_blank">Jiaolong Yang</a>, <a href="https://www.microsoft.com/en-us/research/people/bainguo/" target="_blank">Baining Guo</a></a:focus>
+              <br>
+              <a href="https://arxiv.org/abs/2510.21571" target="_blank">Paper</a> /
+              <a href="https://microsoft.github.io/VITRA/" target="_blank">Webpage</a> /
+              <a href="https://github.com/microsoft/VITRA/" target="_blank">Code</a>
+              <br>
+              <em class="venue venue-top"><strong>ICRA 2026</strong></em> 🔥🔥🔥
+              <p></p>
+              <p>We propose VITRA, a novel approach for pretraining Vision-Language-Action (VLA) models for robotic manipulation using large-scale, unscripted, real-world videos of human hand activities.</p>
+              <p><strong>My contribution:</strong> I focus on the data processing pipeline, leveraging <a href="https://hawor-project.github.io/" target="_blank">HaWoR</a> to reconstruct 3D hand poses from human-centric videos.</p>
+            </td>
+          </tr>
+
+          <tr class="first-author-paper" data-categories="benchmarks" data-published="2025-10-22">
             <td style="padding:20px;width:30%;vertical-align:middle">
               <img src='images/publish/Mvrobobench.png' width="220">
             </td>
@@ -310,85 +482,26 @@
             </td>
           </tr>
 
-          <tr class="first-author-paper" data-categories="models">
+          <tr data-categories="models" data-published="2025-09-24">
             <td style="padding:20px;width:30%;vertical-align:middle">
-              <img src='images/publish/fromvideo.png' width="220">
+              <img src='images/publish/beyond.png' width="220">
             </td>
             <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.177126525.54038135" target="_blank">
-                <papertitle>From Human Videos to Robot Manipulation: A Survey on Scalable Vision-Language-Action Learning with Human-Centric Data</papertitle>
+              <a href="https://arxiv.org/abs/2509.19752" target="_blank">
+                <papertitle>Beyond human demonstrations: Diffusion-based reinforcement learning to generate data for vla training</papertitle>
               </a>
               <br>
-              <a:focus><strong>Zhiyuan Feng</strong>, Qixiu Li, Huizhi Liang, Rushuai Yang, Yichao Shen, Zhiying Du, Zhaowei Zhang, <span class="corresponding"><a href="https://yudeng.github.io/" target="_blank">Yu Deng</a><sup>✉</sup></span>, Li Zhao, Hao Zhao, Zongqing Lu, Oier Mees, Marc Pollefeys, <span class="corresponding"><a href="https://jlyang.org/" target="_blank">Jiaolong Yang</a><sup>✉</sup></span>, <a href="https://www.microsoft.com/en-us/research/people/bainguo/" target="_blank">Baining Guo</a></a:focus>
+              <a:focus>Rushuai Yang, Hangxing Wei, Ran Zhang, <strong>Zhiyuan Feng</strong>, Xiaoyu Chen, Tong Li, Chuheng Zhang, Li Zhao, Jiang Bian, Xiu Su, Yi Chen</a:focus>
               <br>
-              <a href="https://www.techrxiv.org/doi/full/10.36227/techrxiv.177126525.54038135" target="_blank">Paper</a> /
-              <a href="https://aaronfengzy.github.io/HumanCentricToVLA-Survey/" target="_blank">Webpage</a>
-              <br>
-              <em class="venue venue-workshop"><strong>IJCAI 2026 Survey Track</strong></em> 🔥🔥🔥
-              <p></p>
-              <p>We survey how to turn abundant human videos into actionable supervision for VLA models, organizing methods into four categories and outlining key challenges for reliable real-world transfer.</p>
-            </td>
-          </tr>
-
-          <tr data-categories="harnesses">
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <img src='images/publish/AD-MIR.png' width="220">
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://arxiv.org/abs/2602.07625" target="_blank">
-                <papertitle>AD-MIR: Bridging the Gap from Perception to Persuasion in Advertising Video Understanding via Structured Reasoning</papertitle>
-              </a>
-              <br>
-              <a:focus>Binxiao Xu, Junyu Feng, Xiaopeng Lin, Haodong Li, <strong>Zhiyuan Feng</strong>, Bohan Zeng, Shaolin Lu, Ming Lu, Qi She, Wentao Zhang</a:focus>
-              <br>
-              <a href="https://arxiv.org/abs/2602.07625" target="_blank">Paper</a>
-              <br>
-              <em class="venue venue-top"><strong>ICML 2026</strong></em> 🔥🔥🔥
-              <p></p>
-              <p>We propose AD-MIR, a two-stage framework that decodes advertising intent by first constructing a structured multimodal database via semantic retrieval and keyword matching, then reasoning over it with an iterative, evidence-grounded inquiry loop that mimics marketing expertise, achieving state-of-the-art on AdsQA.</p>
-            </td>
-          </tr>
-
-          <tr data-categories="models">
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <img src='images/publish/discover.png' width="220">
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://arxiv.org/abs/2511.19528" target="_blank">
-                <papertitle>Discover, Learn, and Reinforce: Scaling Vision-Language-Action Pretraining with Diverse RL-Generated Trajectories</papertitle>
-              </a>
-              <br>
-              <a:focus>Rushuai Yang, <strong>Zhiyuan Feng</strong>, Tianxiang Zhang, Kaixin Wang, Chuheng Zhang, Li Zhao, Xiu Su, Yi Chen, Jiang Bian</a:focus>
-              <br>
-              <a href="https://arxiv.org/abs/2511.19528" target="_blank">Paper</a>
+              <a href="https://arxiv.org/abs/2509.19752" target="_blank">Paper</a>
               <br>
               <em class="venue venue-arxiv"><strong>arXiv 2025</strong></em>
               <p></p>
-              <p>We propose DLR, an information-theoretic multi-pattern RL framework that generates diverse, high-success manipulation trajectories for scalable VLA pretraining, improving transfer and showing better data-scaling than standard single-pattern RL.</p>
+              <p>We propose a diffusion policy optimization method that uses RL to autonomously generate smooth, low-variance long-horizon manipulation trajectories, enabling VLA training that outperforms models trained on human or Gaussian RL demonstrations on LIBERO.</p>
             </td>
           </tr>
 
-          <tr data-categories="benchmarks">
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <img src='images/publish/WorldReasonBench.png' width="220">
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://arxiv.org/pdf/2605.10434" target="_blank">
-                <papertitle>WorldReasonBench: Human-Aligned Stress Testing of Video Generators as Future World-State Predictors</papertitle>
-              </a>
-              <br>
-              <a:focus>Keming Wu, Yijing Cui, Wenhan Xue, Qijie Wang, Xuan Luo, <strong>Zhiyuan Feng</strong>, Zuhao Yang, Sudong Wang, Sicong Jiang, Haowei Zhu, Zihan Wang, Ping Nie, Wenhu Chen, Bin Wang</a:focus>
-              <br>
-              <a href="https://arxiv.org/pdf/2605.10434" target="_blank">Paper</a> /
-              <a href="https://huggingface.co/datasets/WorldReasonBench/WorldRewardBench" target="_blank">Dataset</a>
-              <br>
-              <em class="venue venue-top"><strong>NeurIPS 2026</strong></em> 🔥🔥🔥
-              <p></p>
-              <p>We introduce WorldReasonBench, a human-aligned benchmark that stress-tests video generators as future world-state predictors across four dimensions—World Knowledge, Human Centric, Logic Reasoning, and Information-Based reasoning—covering diverse tasks from physical dynamics and cultural understanding to spatial geometry and quantitative math.</p>
-            </td>
-          </tr>
-
-          <tr data-categories="">
+          <tr data-categories="" data-published="2025-09-23">
             <td style="padding:20px;width:30%;vertical-align:middle">
               <img src="images/publish/VolSplat.png" width="220" alt="VolSplat voxel-aligned 3D Gaussian prediction pipeline">
             </td>
@@ -408,109 +521,7 @@
             </td>
           </tr>
 
-          <tr data-categories="models">
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <img src='images/publish/HiSpatial.png' width="220">
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://arxiv.org/pdf/2603.25411" target="_blank">
-                <papertitle>HiSpatial: Taming Hierarchical 3D Spatial Understanding in Vision-Language Models</papertitle>
-              </a>
-              <br>
-              <a:focus>Huizhi Liang, Yichao Shen, <a href="https://yudeng.github.io/" target="_blank">Yu Deng</a>, Sicheng Xu, <strong>Zhiyuan Feng</strong>, Tong Zhang, Yaobo Liang, <a href="https://jlyang.org/" target="_blank">Jiaolong Yang</a></a:focus>
-              <br>
-              <a href="https://arxiv.org/pdf/2603.25411" target="_blank">Paper</a> /
-              <a href="https://microsoft.github.io/HiSpatial/" target="_blank">Webpage</a> /
-              <a href="https://github.com/microsoft/HiSpatial" target="_blank">Code</a>
-              <br>
-              <em class="venue venue-top"><strong>CVPR 2026</strong></em> 🔥🔥🔥
-              <p></p>
-              <p>We propose a hierarchical framework that decomposes 3D spatial understanding in VLMs into four progressive levels, and build an automated pipeline over ~5M images to generate 3D spatial VQA data for fine-tuning, achieving state-of-the-art on multiple spatial reasoning benchmarks.</p>
-            </td>
-          </tr>
-
-          <tr data-categories="models">
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <img src='images/publish/VITRA.png' width="220">
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://arxiv.org/abs/2510.21571" target="_blank">
-                <papertitle>VITRA: Scalable vision-language-action model pretraining for robotic manipulation with real-life human activity videos</papertitle>
-              </a>
-              <br>
-              <a:focus>Qixiu Li, <a href="https://yudeng.github.io/" target="_blank">Yu Deng</a>, Yaobo Liang, Lin Luo, Lei Zhou, Chengtang Yao, Lingqi Zeng, <strong>Zhiyuan Feng</strong>, Huizhi Liang, Sicheng Xu, Yizhong Zhang, Xi Chen, Hao Chen, Lily Sun, Dong Chen, <a href="https://jlyang.org/" target="_blank">Jiaolong Yang</a>, <a href="https://www.microsoft.com/en-us/research/people/bainguo/" target="_blank">Baining Guo</a></a:focus>
-              <br>
-              <a href="https://arxiv.org/abs/2510.21571" target="_blank">Paper</a> /
-              <a href="https://microsoft.github.io/VITRA/" target="_blank">Webpage</a> /
-              <a href="https://github.com/microsoft/VITRA/" target="_blank">Code</a>
-              <br>
-              <em class="venue venue-top"><strong>ICRA 2026</strong></em> 🔥🔥🔥
-              <p></p>
-              <p>We propose VITRA, a novel approach for pretraining Vision-Language-Action (VLA) models for robotic manipulation using large-scale, unscripted, real-world videos of human hand activities.</p>
-              <p><strong>My contribution:</strong> I focus on the data processing pipeline, leveraging <a href="https://hawor-project.github.io/" target="_blank">HaWoR</a> to reconstruct 3D hand poses from human-centric videos.</p>
-            </td>
-          </tr>
-
-          <tr data-categories="models">
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <img src='images/publish/beyond.png' width="220">
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://arxiv.org/abs/2509.19752" target="_blank">
-                <papertitle>Beyond human demonstrations: Diffusion-based reinforcement learning to generate data for vla training</papertitle>
-              </a>
-              <br>
-              <a:focus>Rushuai Yang, Hangxing Wei, Ran Zhang, <strong>Zhiyuan Feng</strong>, Xiaoyu Chen, Tong Li, Chuheng Zhang, Li Zhao, Jiang Bian, Xiu Su, Yi Chen</a:focus>
-              <br>
-              <a href="https://arxiv.org/abs/2509.19752" target="_blank">Paper</a>
-              <br>
-              <em class="venue venue-arxiv"><strong>arXiv 2025</strong></em>
-              <p></p>
-              <p>We propose a diffusion policy optimization method that uses RL to autonomously generate smooth, low-variance long-horizon manipulation trajectories, enabling VLA training that outperforms models trained on human or Gaussian RL demonstrations on LIBERO.</p>
-            </td>
-          </tr>
-
-          <tr data-categories="models">
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <img src='images/publish/himoevla.png' width="220">
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://arxiv.org/pdf/2512.05693" target="_blank">
-                <papertitle>HiMoE-VLA: Hierarchical Mixture-of-Experts for Generalist Vision-Language-Action Policies</papertitle>
-              </a>
-              <br>
-              <a:focus>Zhiying Du, Bei Liu, Yaobo Liang, Yichao Shen, Haidong Cao, Xiangyu Zheng, <strong>Zhiyuan Feng</strong>, Zuxuan Wu, <a href="https://jlyang.org/" target="_blank">Jiaolong Yang</a>, Yu-Gang Jiang</a:focus>
-              <br>
-              <a href="https://arxiv.org/pdf/2512.05693" target="_blank">Paper</a> /
-              <a href="https://github.com/ZhiyingDu/HiMoE-VLA" target="_blank">Code</a>
-              <br>
-              <em class="venue venue-arxiv"><strong>arXiv 2025</strong></em>
-              <p></p>
-              <p>We propose <strong>HiMoE-VLA</strong>, a vision-language-action framework that tackles cross-embodiment heterogeneity via a Hierarchical Mixture-of-Experts action module, adaptively handling diverse action spaces, sensor configurations, and control frequencies to deliver consistent gains and robust generalization across simulation benchmarks and real-world robotic platforms.</p>
-            </td>
-          </tr>
-
-          <tr data-categories="benchmarks">
-            <td style="padding:20px;width:30%;vertical-align:middle">
-              <img src='images/publish/HSSBench.png' width="220">
-            </td>
-            <td style="padding:20px;width:70%;vertical-align:middle">
-              <a href="https://arxiv.org/pdf/2506.03922" target="_blank">
-                <papertitle>HSSBench: Benchmarking Humanities and Social Sciences Ability for Multimodal Large Language Models</papertitle>
-              </a>
-              <br>
-              <a:focus>Zhaolu Kang, Junhao Gong, Jiaxu Yan, Wanke Xia, Yian Wang, Ziwen Wang, Huaxuan Ding, Zhuo Cheng, Wenhao Cao, <strong>Zhiyuan Feng</strong>, Siqi He, Shannan Yan, Junzhe Chen, Xiaomin He, Chaoya Jiang, Wei Ye, Kaidong Yu, Xuelong Li</a:focus>
-              <br>
-              <a href="https://arxiv.org/pdf/2506.03922" target="_blank">Paper</a> /
-              <a href="https://github.com/Zhaolu-K/HSSBench" target="_blank">Code</a>
-              <br>
-              <em class="venue venue-top"><strong>ICLR 2026</strong></em>
-              <p></p>
-              <p>HSSBench is a multilingual (UN six languages) benchmark of 13,000+ expert-curated samples designed to evaluate MLLMs’ cross-disciplinary, concept-to-vision reasoning in Humanities and Social Sciences, revealing clear gaps even in state-of-the-art models.</p>
-            </td>
-          </tr>
-
-          <tr data-categories="models">
+          <tr data-categories="models" data-published="2025-06-09">
             <td style="padding:20px;width:30%;vertical-align:middle">
               <img src='images/publish/MIRA.png' width="220">
             </td>
@@ -531,8 +542,28 @@
             </td>
           </tr>
 
+          <tr data-categories="benchmarks" data-published="2025-06-04">
+            <td style="padding:20px;width:30%;vertical-align:middle">
+              <img src='images/publish/HSSBench.png' width="220">
+            </td>
+            <td style="padding:20px;width:70%;vertical-align:middle">
+              <a href="https://arxiv.org/pdf/2506.03922" target="_blank">
+                <papertitle>HSSBench: Benchmarking Humanities and Social Sciences Ability for Multimodal Large Language Models</papertitle>
+              </a>
+              <br>
+              <a:focus>Zhaolu Kang, Junhao Gong, Jiaxu Yan, Wanke Xia, Yian Wang, Ziwen Wang, Huaxuan Ding, Zhuo Cheng, Wenhao Cao, <strong>Zhiyuan Feng</strong>, Siqi He, Shannan Yan, Junzhe Chen, Xiaomin He, Chaoya Jiang, Wei Ye, Kaidong Yu, Xuelong Li</a:focus>
+              <br>
+              <a href="https://arxiv.org/pdf/2506.03922" target="_blank">Paper</a> /
+              <a href="https://github.com/Zhaolu-K/HSSBench" target="_blank">Code</a>
+              <br>
+              <em class="venue venue-top"><strong>ICLR 2026</strong></em>
+              <p></p>
+              <p>HSSBench is a multilingual (UN six languages) benchmark of 13,000+ expert-curated samples designed to evaluate MLLMs’ cross-disciplinary, concept-to-vision reasoning in Humanities and Social Sciences, revealing clear gaps even in state-of-the-art models.</p>
+            </td>
+          </tr>
+
           <!-- Earlier specialized model work remains available in All. -->
-          <tr data-categories="">
+          <tr data-categories="" data-published="2025-03-17">
             <td style="padding:20px;width:30%;vertical-align:middle">
               <img src='images/publish/TransDiff.png' width="220">
             </td>
@@ -552,7 +583,7 @@
             </td>
           </tr>
 
-          <tr class="first-author-paper" data-categories="">
+          <tr class="first-author-paper" data-categories="" data-published="2022">
             <td style="padding:20px;width:30%;vertical-align:middle">
               <img src='images/publish/DEL.png' width="220">
             </td>

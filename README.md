@@ -7,12 +7,16 @@ This is a static website. Open [index.html](./index.html) to preview it; no buil
 [cv/Zhiyuan_Feng_CV.html](./cv/Zhiyuan_Feng_CV.html) is the editable, self-contained
 three-page English CV. [cv/Zhiyuan_Feng_CV.pdf](./cv/Zhiyuan_Feng_CV.pdf) is the printable
 PDF version, linked directly from the homepage's contact row. The CV uses the homepage's
-verified content as of October 2026, retains full
+verified content as of December 2026, retains full
 author lists for 17 selected publications, marks first/co-first authorship, and separates preprints.
+CogACT2 is presented as a project under the current Microsoft Research Asia experience,
+with the role `Contributor`, a project summary and resource links, and no author list.
+Its contribution summary covers training-data construction and RoboDojo evaluation.
 Use `First author` when Zhiyuan is listed first, even with equal contribution; use
 `Co-first author` for shared first authorship when listed later. Omit equal-contribution
 asterisks on the CV's `First author` entries; retain them on `Co-first author` entries.
-The homepage retains the papers' original contribution markers.
+The homepage retains the papers' original contribution markers, except for CogACT2's
+compact co-author summary.
 The undergraduate degree is written without a B.S./B.E. abbreviation because the homepage
 currently uses both; confirm the official degree type before changing it.
 
@@ -96,6 +100,13 @@ hidden from screen readers. Dates, message text, and links are unchanged by the 
 
 Selected Papers supports All, Agent harnesses, Foundation models, and Benchmarks and evaluation.
 All is the default and displays every paper. Filtering preserves publication order and first-author highlighting.
+Keep rows in reverse chronological order using `data-published`: the initial arXiv
+submission date where available, otherwise the original publication date (or year when
+that is the only known precision). Do not sort by acceptance dates, later revisions,
+or authorship role. Equal dates retain their relative order. This order is static HTML,
+so it also applies without JavaScript.
+The human-video survey uses the initial submission date of
+[arXiv:2606.00054](https://arxiv.org/abs/2606.00054), May 18, 2026.
 
 Each active paper row in [index.html](./index.html) needs a `data-categories` attribute:
 
@@ -108,6 +119,12 @@ Use `data-categories=""` for work outside the current research areas, shown only
 HarnessPro and EnactOpt belong to harnesses and are listed as arXiv 2026 preprints.
 TaskGround belongs to both harnesses and benchmarks; specialized work such as VolSplat,
 TransDiff, and DCRNN currently remains in All.
+CogACT2 belongs to models and is listed as an arXiv 2026 preprint. Its homepage entry
+shows `Zhiyuan Feng · Co-author` instead of a full author list and summarizes participation
+in training-data construction and RoboDojo evaluation. It is not marked as a first-author paper.
+Its resource row links to the paper, project page, GitHub code, model collection,
+benchmark evaluation guide, and released RoboDojo checkpoint. Do not list planned
+ImageAct data or pretraining releases as available resources.
 
 The controls appear only after JavaScript initializes. Without JavaScript, the complete publication list remains visible.
 Filter styles in [stylesheet.css](./stylesheet.css) follow day/night mode.
@@ -118,6 +135,15 @@ HarnessPro and EnactOpt use `*-preview.png` thumbnails in [images/publish/](./im
 Each preview stacks the original overview above its corresponding `*2.png` results panel,
 matching their widths while preserving aspect ratios and leaving a small white gap.
 Keep both source panels when regenerating previews. Clicking a thumbnail opens the full combined image.
+[CogACT2-preview.png](./images/publish/CogACT2-preview.png) stacks Figures 1–4 from the
+[paper](https://arxiv.org/abs/2611.37948) (CC BY 4.0): the overview
+([CogACT2.png](./images/publish/CogACT2.png)), model architecture
+([CogACT2-architecture.svg](./images/publish/CogACT2-architecture.svg)), camera calibration
+([CogACT2-calibration.png](./images/publish/CogACT2-calibration.png)), and ImageAct data construction
+([CogACT2-ImageAct.png](./images/publish/CogACT2-ImageAct.png)).
+Render the architecture SVG on white, match all four panels to 1999px width while preserving
+aspect ratios, and insert 32px white gaps. The combined PNG is 1999 × 2464px.
+Retain all original figures when regenerating it. Clicking the preview opens the full combined image.
 
 ## Personal photo gallery
 
