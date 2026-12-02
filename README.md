@@ -7,11 +7,12 @@ This is a static website. Open [index.html](./index.html) to preview it; no buil
 [cv/Zhiyuan_Feng_CV.html](./cv/Zhiyuan_Feng_CV.html) is the editable, self-contained
 three-page English CV. [cv/Zhiyuan_Feng_CV.pdf](./cv/Zhiyuan_Feng_CV.pdf) is the printable
 PDF version, linked directly from the homepage's contact row. The CV uses the homepage's
-verified content as of December 2026, retains full
-author lists for 17 selected publications, marks first/co-first authorship, and separates preprints.
-CogACT2 is presented as a project under the current Microsoft Research Asia experience,
-with the role `Contributor`, a project summary and resource links, and no author list.
+verified content as of December 2026, includes 18 selected publications, marks
+first/co-first authorship, and separates preprints. CogACT2 is the first entry in
+Selected Preprints, with the role `Contributor`, resource links, and no author list;
+it is not embedded in the research-experience entries.
 Its contribution summary covers training-data construction and RoboDojo evaluation.
+The other 17 publications retain full author lists.
 Use `First author` when Zhiyuan is listed first, even with equal contribution; use
 `Co-first author` for shared first authorship when listed later. Omit equal-contribution
 asterisks on the CV's `First author` entries; retain them on `Co-first author` entries.
