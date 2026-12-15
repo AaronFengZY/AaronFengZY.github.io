@@ -127,8 +127,9 @@ or first-author wording in News. Results appear in the description,
 not separate cards: 99.25% LIBERO success, 93.17% RoboTwin 2.0 success, and a
 22.5-percentage-point real-world gain over the strongest evaluated baseline
 (75.0% success across four tasks).
-Its asterisk denotes an MSRA internship, not equal contribution. Do not label it as
-an accepted conference paper or add unverified project/code links.
+The homepage omits its internship asterisk and footnote for a compact author line.
+The author line uses normal letter spacing without reducing its font size.
+Do not label it as an accepted conference paper or add unverified project/code links.
 TaskGround belongs to both harnesses and benchmarks; specialized work such as VolSplat,
 TransDiff, and DCRNN currently remains in All.
 CogACT2 belongs to models and is listed as an arXiv 2026 preprint. Its homepage entry

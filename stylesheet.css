@@ -323,6 +323,10 @@ table.papers tr.first-author-paper > td:first-child {
   scroll-margin-top: 80px;
 }
 
+#auxgeowam a\:focus {
+  letter-spacing: normal;
+}
+
 /* Paper thumbnails */
 table.papers img {
   border-radius: 8px;
