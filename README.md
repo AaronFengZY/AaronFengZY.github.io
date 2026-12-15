@@ -7,12 +7,13 @@ This is a static website. Open [index.html](./index.html) to preview it; no buil
 [cv/Zhiyuan_Feng_CV.html](./cv/Zhiyuan_Feng_CV.html) is the editable, self-contained
 three-page English CV. [cv/Zhiyuan_Feng_CV.pdf](./cv/Zhiyuan_Feng_CV.pdf) is the printable
 PDF version, linked directly from the homepage's contact row. The CV uses the homepage's
-verified content as of December 2026, includes 18 selected publications, marks
-first/co-first authorship, and separates preprints. CogACT2 is the first entry in
-Selected Preprints, with the role `Contributor`, resource links, and no author list;
+verified content as of December 2026, includes 19 selected publications, marks
+first/co-first authorship, and separates preprints. AuxGeoWAM is the first entry in
+Selected Preprints and is marked `First author`. CogACT2 follows with the role
+`Contributor`, resource links, and no author list;
 it is not embedded in the research-experience entries.
 Its contribution summary covers training-data construction and RoboDojo evaluation.
-The other 17 publications retain full author lists.
+The other 18 publications retain full author lists.
 Use `First author` when Zhiyuan is listed first, even with equal contribution; use
 `Co-first author` for shared first authorship when listed later. Omit equal-contribution
 asterisks on the CV's `First author` entries; retain them on `Co-first author` entries.
@@ -25,6 +26,8 @@ To update the PDF, edit the HTML and print from a Chromium browser using A4 pape
 100% scale, no browser headers/footers, no extra margins, and background graphics enabled.
 The page padding and page numbers are part of the document. Keep the CV synchronized with
 the homepage after changes to publications, experience, service, or awards.
+The compact final sheet uses 12mm top and 13mm side padding, with its footer aligned
+to those side margins, to retain three pages without reducing the publication font sizes.
 
 ## Google Search Console verification
 
@@ -118,6 +121,14 @@ Each active paper row in [index.html](./index.html) needs a `data-categories` at
 Separate multiple categories with spaces, for example `data-categories="harnesses benchmarks"`.
 Use `data-categories=""` for work outside the current research areas, shown only in All.
 HarnessPro and EnactOpt belong to harnesses and are listed as arXiv 2026 preprints.
+AuxGeoWAM belongs to models and leads the list as an arXiv 2026 preprint, with
+the same subtle first-author highlighting as other papers, without an extra badge
+or first-author wording in News. Results appear in the description,
+not separate cards: 99.25% LIBERO success, 93.17% RoboTwin 2.0 success, and a
+22.5-percentage-point real-world gain over the strongest evaluated baseline
+(75.0% success across four tasks).
+Its asterisk denotes an MSRA internship, not equal contribution. Do not label it as
+an accepted conference paper or add unverified project/code links.
 TaskGround belongs to both harnesses and benchmarks; specialized work such as VolSplat,
 TransDiff, and DCRNN currently remains in All.
 CogACT2 belongs to models and is listed as an arXiv 2026 preprint. Its homepage entry
@@ -131,6 +142,17 @@ The controls appear only after JavaScript initializes. Without JavaScript, the c
 Filter styles in [stylesheet.css](./stylesheet.css) follow day/night mode.
 
 ## Publication previews
+
+[AuxGeoWAM-preview.png](./images/publish/AuxGeoWAM-preview.png) stacks the model
+architecture first, then the training-only geometry recipe and real-world results, at 1800px width with
+32px white gaps, preserving each panel's aspect ratio (1800 × 3761px overall).
+The original [teaser](./images/publish/AuxGeoWAM-teaser.pdf) and
+[architecture](./images/publish/AuxGeoWAM-architecture.pdf) PDFs were copied from
+the author's local arXiv source figures.
+[AuxGeoWAM-real-world.png](./images/publish/AuxGeoWAM-real-world.png) is Figure 5 from
+[arXiv v1](https://arxiv.org/html/2612.21728v1): it reports 75.0% average success,
+not the 77.5% in an older local figure. Keep the published results when regenerating
+the preview. Its task frames are training demonstrations, not evaluation rollouts.
 
 HarnessPro and EnactOpt use `*-preview.png` thumbnails in [images/publish/](./images/publish/).
 Each preview stacks the original overview above its corresponding `*2.png` results panel,

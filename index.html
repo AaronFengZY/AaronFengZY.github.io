@@ -17,7 +17,7 @@
   <meta name="twitter:description" content="Ph.D. candidate at Tsinghua University. Embodied AI · Vision-Language-Action · Spatial Reasoning.">
   <meta name="twitter:image" content="images/my/profile.png">
 
-  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=memories-1">
+  <link rel="stylesheet" type="text/css" href="stylesheet.css?v=auxgeowam-1">
   <link rel="stylesheet" href="image-viewer.css?v=memories-1">
   <script src="cyber-scene.js?v=spaceship-1" defer></script>
   <script src="image-viewer.js?v=memories-1" defer></script>
@@ -126,6 +126,12 @@
           <heading id="news-heading" role="heading" aria-level="2">News</heading>
           <ul class="news-feed">
             <li>
+              <time class="news-date" datetime="2026-12-14">[2026-12-14]</time>
+              <div class="news-message">
+                <span class="news-icon" aria-hidden="true">🚀</span>Our work <a href="https://arxiv.org/abs/2612.21728" target="_blank" rel="noopener">AuxGeoWAM</a> is now available on arXiv. Training-only geometry supervision strengthens world action models, reaching <strong>99.25% on LIBERO</strong>, <strong>93.17% on RoboTwin 2.0</strong>, and <strong>75.0% success across four real-world tasks</strong>, without an extra geometry branch at inference.
+              </div>
+            </li>
+            <li>
               <time class="news-date" datetime="2026-11-27">[2026-11-27]</time>
               <div class="news-message">
                 <span class="news-icon" aria-hidden="true">🤖</span>Our work <a href="https://arxiv.org/abs/2611.37948" target="_blank" rel="noopener">CogACT2</a>, a simple 2.4B vision-language-action model for strong and generalizable robotic manipulation, is now available on arXiv. <a href="https://microsoft.github.io/CogACT2/" target="_blank" rel="noopener">Webpage</a>.
@@ -228,6 +234,27 @@
             <span id="publication-count" class="publication-count" role="status" aria-live="polite" aria-atomic="true"></span>
           </div>
         <table class="papers" style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+          <tr id="auxgeowam" class="first-author-paper" data-categories="models" data-published="2026-12-14">
+            <td style="padding:20px;width:30%;vertical-align:middle">
+              <img src="images/publish/AuxGeoWAM-preview.png" width="220" height="460" alt="AuxGeoWAM model architecture and training-only geometry recipe, followed by AGIBOT G1 training-demonstration examples and measured policy results">
+            </td>
+            <td style="padding:20px;width:70%;vertical-align:middle">
+              <a href="https://arxiv.org/abs/2612.21728" target="_blank" rel="noopener">
+                <papertitle>AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models</papertitle>
+              </a>
+              <br>
+              <a:focus><strong>Zhiyuan Feng*</strong>, Zhenhua Liu, <a href="https://yudeng.github.io/" target="_blank" rel="noopener">Yu Deng</a>, Jianfeng Xiang, Sicheng Xu, Qixiu Li, Sen Ye, Chengbo Yuan, Zelong Lv, Lin Luo, <span class="corresponding"><a href="https://jlyang.org/" target="_blank" rel="noopener">Jiaolong Yang</a><sup>✉</sup></span>, <a href="https://www.microsoft.com/en-us/research/people/bainguo/" target="_blank" rel="noopener">Baining Guo</a></a:focus>
+              <br>
+              <small>* Work done during an internship at Microsoft Research Asia.</small>
+              <br>
+              <a href="https://arxiv.org/pdf/2612.21728" target="_blank" rel="noopener">Paper</a>
+              <br>
+              <em class="venue venue-arxiv"><strong>arXiv 2026</strong></em>
+              <p><strong>Learn geometry during training, deploy without a geometry branch.</strong> We propose <strong>AuxGeoWAM</strong>, which adds an auxiliary Geometry DiT to denoise current and future XYZ point maps. Fixed one-way attention lets geometric gradients improve the visual backbone without exposing geometry tokens to the policy. We remove the branch at inference, preserving the original policy inputs and inference architecture.</p>
+              <p>AuxGeoWAM achieves <strong>99.25% success on LIBERO</strong> and <strong>93.17% on RoboTwin 2.0</strong>, and improves zero-shot LIBERO-Plus performance by <strong>6.35 percentage points over Fast-WAM-Joint</strong>. On four real-world pick-and-place tasks, it achieves <strong>75.0% success</strong>, exceeding the strongest evaluated baseline by <strong>22.5 percentage points</strong>, without depth at deployment.</p>
+            </td>
+          </tr>
+
           <tr data-categories="models" data-published="2026-11-27">
             <td style="padding:20px;width:30%;vertical-align:middle">
               <img src="images/publish/CogACT2-preview.png" width="220" height="271" alt="CogACT2 benchmark overview, VLA architecture, camera-space calibration pipeline, and ImageAct training-data construction">

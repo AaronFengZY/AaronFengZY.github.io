@@ -319,6 +319,10 @@ table.papers tr.first-author-paper > td:first-child {
   box-shadow: inset 2px 0 0 var(--first-author-accent);
 }
 
+#auxgeowam {
+  scroll-margin-top: 80px;
+}
+
 /* Paper thumbnails */
 table.papers img {
   border-radius: 8px;
